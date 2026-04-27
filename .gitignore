@@ -1,0 +1,9 @@
+tmp/
+dist/
+coverage.out
+.env
+.env.*
+*.test
+*.out
+.DS_Store
+.claude/
